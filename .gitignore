@@ -1,0 +1,10 @@
+# Model artifacts
+*.pkl
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
